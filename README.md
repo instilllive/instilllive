@@ -1,4 +1,4 @@
-# Hi, I'm Mark
+# Hi, I am Mark
 
 I'm a solo builder in Virginia, working as [Instill.Live](https://engrainedtickets.com). My main project is **[Engrained Ticketing Co.](https://engrainedtickets.com)**, a ticketing site for small and mid-size live shows.
 
@@ -8,11 +8,8 @@ Fans see one all-in price, buy with just a name and email, and get a door pass w
 
 - **[Engrained](https://engrainedtickets.com)** — fair-price ticketing for venues, artists, and promoters. A public showcase (screenshots and product notes, no source) is at [instilllive/engrained-showcase](https://github.com/instilllive/engrained-showcase).
 - **Sol** — a voice orb companion I use at home, with work underway on a portable version that can listen to music and move with the beat.
-- **Math visuals** — interactive pieces such as Field Lines, built as Mac apps.
 - **Game development** — learning Xbox and Unreal, including games I want to make myself.
 - **Bug-bounty learning** — studying published audits and writing careful tests, with a focus on payments and replay bugs.
-
-I also keep a [videography portfolio](https://github.com/instilllive/portfolio) of festival and EDM iPhone edits.
 
 ## How I build
 
@@ -20,7 +17,8 @@ I work with [Grok Bot](https://grok.com) and other AI tools to write code, revie
 
 ## Open to new tasks and collaborations
 
-I'm ready to take on new work: building and testing product features, especially around ticketing, payments, and careful security reviews. If you have a task, a collaboration, or want read access to a private repo, email [hello@engrainedtickets.com](mailto:hello@engrainedtickets.com).
+I'm ready to take on new work: building and testing product features, especially around ticketing, payments, and careful security reviews. I have openings for EDM Event Videography too. 
+If you have a task, a collaboration, or want read access to a private repo, email [hello@engrainedtickets.com](mailto:hello@engrainedtickets.com).
 
 ## Links
 
