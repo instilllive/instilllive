@@ -1,28 +1,34 @@
-# Hi, I am Mark
+# Hi, I'm Mark Flores
 
-I'm a solo builder in Virginia, working as [Instill.Live](https://engrainedtickets.com). My main project is **[Engrained Ticketing Co.](https://engrainedtickets.com)**, a ticketing site for small and mid-size live shows.
+I'm a solo builder in Virginia building practical crypto-safety tools, browser games, and desktop utilities with [Grok Bots](https://grok.com) and Grok Build.
 
-Fans see one all-in price, buy with just a name and email, and get a door pass whose code changes every 20 seconds. Organizers set a resale cap so tickets can't be resold above it, and each sale is paid straight into the host's own Stripe account. Engrained is in test mode today (no real charges) while I finish launch checks.
+## What I'm building with Grok
 
-## What I build
+### 1. Doge X Bridge (X-native Dogecoin tipping & safety)
+A web app and MCP server that makes sending Dogecoin to X `@handles` safer and simpler.
+- **Simple & Pro modes:** Calm one-column mobile flow by default, plus a full technical inspection mode for power users.
+- **Address-poisoning defense:** Full Base58 `D...` checksum validation, lookalike address detection (highlights differing middle characters and requires confirmation), and opt-in SoChain poisoning flags.
+- **Verified end-to-end:** Automated Playwright browser tests (including mobile), unit tests, and wallet/QR handoffs for Dogecoin mainnet and DogeOS testnet.
 
-- **[Engrained](https://engrainedtickets.com)** — fair-price ticketing for venues, artists, and promoters. A public showcase (screenshots and product notes, no source) is at [instilllive/engrained-showcase](https://github.com/instilllive/engrained-showcase).
-- **Sol** — a voice orb companion I use at home, with work underway on a portable version that can listen to music and move with the beat.
-- **Game development** — learning Xbox and Unreal, including games I want to make myself.
-- **Bug-bounty learning** — studying published audits and writing careful tests, with a focus on payments and replay bugs.
+![Doge X Bridge in Simple mode](doge-x-bridge-simple.png)
 
-## How I build
+### 2. Much Moon City (2D + 3D browser game)
+A solo-built Dogecoin-themed browser world built from scratch with Grok:
+- Full **2D interactive town** with a built-in Map Editor, NPCs, quests, and read-along audio.
+- A **60fps mobile 3D neon street prototype** running in Three.js on iPhone.
 
-I work with [Grok Bot](https://grok.com) and other AI tools to write code, review it, run tests, and produce short how-it-works videos. I still make the product decisions, and Engrained's source stays private.
+### 3. Community & Desktop Tools
+- **DogeOS Community Guard Bot:** Anti-scam and impersonation-defense Discord bot (138/138 automated tests passing).
+- **Local Voice Companion Orb:** A macOS desktop voice orb that connects to my daily builder workflow.
+- **Multi-Vehicle OBD Scanner:** A simple diagnostic reader I built for my own family's cars.
 
-## Open to new tasks and collaborations
+## How I build with Grok
 
-I'm ready to take on new work: building and testing product features, especially around ticketing, payments, and careful security reviews. I have openings for EDM Event Videography too. 
-If you have a task, a collaboration, or want read access to a private repo, email [hello@engrainedtickets.com](mailto:hello@engrainedtickets.com).
+I work day-to-day with a small team of Grok Bots (led by my builder bot, **Sol**, plus design and research teammates) and use Grok Build to inspect and ship real code across web, mobile, and macOS.
 
 ## Links
 
-- Site: [engrainedtickets.com](https://engrainedtickets.com)
-- X: [x.com/Dxter113](https://x.com/Dxter113)
-- Email: [hello@engrainedtickets.com](mailto:hello@engrainedtickets.com)
-- Portfolio: [github.com/instilllive/portfolio](https://github.com/instilllive/portfolio)
+- X: [@Dxter113](https://x.com/Dxter113)
+- GitHub: [github.com/instilllive](https://github.com/instilllive)
+- Videography portfolio: [github.com/instilllive/portfolio](https://github.com/instilllive/portfolio)
+- Email: [mark1280608@gmail.com](mailto:mark1280608@gmail.com)
